@@ -1,0 +1,32 @@
+export const mockPayments = [
+  {
+    id: 'pay1',
+    tenantName: 'Ravi Kumar',
+    tenantId: 't1',
+    unit: '203',
+    amount: 12000,
+    dueDate: '05 Sep 2026',
+    paymentDate: 'Not Paid',
+    status: 'Pending',
+  },
+  {
+    id: 'pay2',
+    tenantName: 'Vikram Rao',
+    tenantId: 't3',
+    unit: '201',
+    amount: 12500,
+    dueDate: '05 Sep 2026',
+    paymentDate: '04 Sep 2026',
+    status: 'Paid',
+  },
+  {
+    id: 'pay3',
+    tenantName: 'Suresh Kumar',
+    tenantId: 't8',
+    unit: '301',
+    amount: 13500,
+    dueDate: '05 Sep 2026',
+    paymentDate: 'Not Paid',
+    status: 'Overdue',
+  },
+];
